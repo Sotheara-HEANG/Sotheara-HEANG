@@ -80,9 +80,9 @@ overlooks. My background in probability and statistics is how I understand
 
 <p align="center"><i>Languages &amp; data</i></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,mysql,postgresql,sqlite&perline=4" alt="Languages and databases">
+  <img src="https://skillicons.dev/icons?i=python,mysql,sqlite&perline=3" alt="Languages and databases">
 </p>
-<p align="center">Python · SQL · MySQL · PostgreSQL · SQLite</p>
+<p align="center">Python · SQL · MySQL · SQLite</p>
 
 <p align="center"><i>Tools</i></p>
 <p align="center">
