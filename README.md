@@ -2,17 +2,17 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Monotype+Corsiva&size=56&duration=1&pause=1000&color=F5F3FF&center=true&vCenter=true&width=820&height=80&lines=Where+Science+Meets+the+Unknown">
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Monotype+Corsiva&size=56&duration=1&pause=1000&color=4C1D95&center=true&vCenter=true&width=820&height=80&lines=Where+Science+Meets+the+Unknown">
-    <img src="https://readme-typing-svg.demolab.com?font=Monotype+Corsiva&size=56&duration=1&pause=1000&color=7C3AED&center=true&vCenter=true&width=820&height=80&lines=Where+Science+Meets+the+Unknown" alt="Where Science Meets the Unknown">
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Satisfy&size=56&duration=1&pause=1000&color=F5F3FF&center=true&vCenter=true&width=820&height=80&lines=Where+Science+Meets+the+Unknown">
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Satisfy&size=56&duration=1&pause=1000&color=4C1D95&center=true&vCenter=true&width=820&height=80&lines=Where+Science+Meets+the+Unknown">
+    <img src="https://readme-typing-svg.demolab.com?font=Satisfy&size=56&duration=1&pause=1000&color=7C3AED&center=true&vCenter=true&width=820&height=80&lines=Where+Science+Meets+the+Unknown" alt="Where Science Meets the Unknown">
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Monotype+Corsiva&size=38&duration=1&pause=1000&color=C4B5FD&center=true&vCenter=true&width=500&height=48&lines=Hey,+I'm+Sotheara+Heang">
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Monotype+Corsiva&size=38&duration=1&pause=1000&color=6D28D9&center=true&vCenter=true&width=500&height=48&lines=Hey,+I'm+Sotheara+Heang">
-    <img src="https://readme-typing-svg.demolab.com?font=Monotype+Corsiva&size=38&duration=1&pause=1000&color=7C3AED&center=true&vCenter=true&width=500&height=48&lines=Hey,+I'm+Sotheara+Heang" alt="Hey, I'm Sotheara Heang">
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Monotype+Corsiva&size=38&duration=1&pause=1000&color=C4B5FD&center=true&vCenter=true&width=500&height=48&lines=Hey%2C+I%27m+Sotheara+Heang">
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Monotype+Corsiva&size=38&duration=1&pause=1000&color=6D28D9&center=true&vCenter=true&width=500&height=48&lines=Hey%2C+I%27m+Sotheara+Heang">
+    <img src="https://readme-typing-svg.demolab.com?font=Monotype+Corsiva&size=38&duration=1&pause=1000&color=7C3AED&center=true&vCenter=true&width=500&height=48&lines=Hey%2C+I%27m+Sotheara+Heang" alt="Hey, I'm Sotheara Heang">
   </picture>
 </p>
 
@@ -23,7 +23,7 @@
 </p>
 
 <p align="center">
-  <a href="https://sotheara-heang.github.io/My-portfolio/"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
+  <a href="https://sotheara-heang.github.io/My-portfolio/"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/heang-sotheara-65a4423b6"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:sotheara.heang204@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
