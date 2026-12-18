@@ -10,9 +10,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Monotype+Corsiva&size=38&duration=1&pause=1000&color=C4B5FD&center=true&vCenter=true&width=500&height=48&lines=Hey%2C+I%27m+Sotheara+Heang">
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Monotype+Corsiva&size=38&duration=1&pause=1000&color=6D28D9&center=true&vCenter=true&width=500&height=48&lines=Hey%2C+I%27m+Sotheara+Heang">
-    <img src="https://readme-typing-svg.demolab.com?font=Monotype+Corsiva&size=38&duration=1&pause=1000&color=7C3AED&center=true&vCenter=true&width=500&height=48&lines=Hey%2C+I%27m+Sotheara+Heang" alt="Hey, I'm Sotheara Heang">
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Monotype+Corsiva&size=38&duration=1&pause=1000&color=C4B5FD&center=true&vCenter=true&width=500&height=48&lines=Hey+I+am+Sotheara+Heang">
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Monotype+Corsiva&size=38&duration=1&pause=1000&color=6D28D9&center=true&vCenter=true&width=500&height=48&lines=Hey+I+am+Sotheara+Heang">
+    <img src="https://readme-typing-svg.demolab.com?font=Monotype+Corsiva&size=38&duration=1&pause=1000&color=7C3AED&center=true&vCenter=true&width=500&height=48&lines=Hey+I+am+Sotheara+Heang" alt="Hey, I'm Sotheara Heang">
   </picture>
 </p>
 
