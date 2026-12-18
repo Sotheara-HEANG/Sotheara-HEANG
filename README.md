@@ -2,9 +2,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Satisfy&size=56&duration=1&pause=1000&color=F5F3FF&center=true&vCenter=true&width=820&height=80&lines=Where+Science+Meets+the+Unknown">
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Satisfy&size=56&duration=1&pause=1000&color=4C1D95&center=true&vCenter=true&width=820&height=80&lines=Where+Science+Meets+the+Unknown">
-    <img src="https://readme-typing-svg.demolab.com?font=Satisfy&size=56&duration=1&pause=1000&color=7C3AED&center=true&vCenter=true&width=820&height=80&lines=Where+Science+Meets+the+Unknown" alt="Where Science Meets the Unknown">
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Yellowtail&size=56&duration=1&pause=1000&color=F5F3FF&center=true&vCenter=true&width=820&height=80&lines=Where+Science+Meets+the+Unknown">
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Yellowtail&size=56&duration=1&pause=1000&color=4C1D95&center=true&vCenter=true&width=820&height=80&lines=Where+Science+Meets+the+Unknown">
+    <img src="https://readme-typing-svg.demolab.com?font=Yellowtail&size=56&duration=1&pause=1000&color=7C3AED&center=true&vCenter=true&width=820&height=80&lines=Where+Science+Meets+the+Unknown" alt="Where Science Meets the Unknown">
   </picture>
 </p>
 
